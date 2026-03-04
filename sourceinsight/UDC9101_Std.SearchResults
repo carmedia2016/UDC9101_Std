@@ -1,0 +1,15 @@
+---- vSysFreqChk Matches (2 in 2 files) ----
+SYS_logic.c (e:\stm32\stm32f103vb\udc9101_std\user):void vSysFreqChk(void)
+SYS_Mainp.c (e:\stm32\stm32f103vb\udc9101_std\user):			vSysFreqChk();	
+---- PowerOnDelayCnt Matches (11 in 6 files) ----
+SYS_GlobalVar.h (e:\stm32\stm32f103vb\udc9101_std\user\include):	uint16_t	PowerOnDelayCnt;		//上电延时记时器
+SYS_GlobalVar.h (e:\stm32\stm32f103vb\udc9101_std\user\include):	uint16_t 	PowerOnDelayCnt;
+SYS_INV_REG.c (e:\stm32\stm32f103vb\udc9101_std\user):		if(PowerOnDelayCnt < (POWERONDELAYTIME - 5))
+SYS_LED.c (e:\stm32\stm32f103vb\udc9101_std\user):	if(PowerOnDelayCnt <= 100)
+SYS_logic.c (e:\stm32\stm32f103vb\udc9101_std\user):		PowerOnDelayCnt++;
+SYS_logic.c (e:\stm32\stm32f103vb\udc9101_std\user)://	 	if(PowerOnDelayCnt < 10)
+SYS_logic.c (e:\stm32\stm32f103vb\udc9101_std\user):		if(PowerOnDelayCnt >= POWERONDELAYTIME)
+SYS_Mainp.c (e:\stm32\stm32f103vb\udc9101_std\user):		if((WorkMode==1) && (PowerOnDelayCnt >= 50))   // wlm 
+SYS_Mainp.c (e:\stm32\stm32f103vb\udc9101_std\user):		else if(PowerOnDelayCnt >= 100)		//上电2s后才进行通信和计算
+SYS_Mainp.c (e:\stm32\stm32f103vb\udc9101_std\user):		else if(PowerOnDelayCnt >= 10) 
+SYS_PFC_REG.c (e:\stm32\stm32f103vb\udc9101_std\user):		if(PowerOnDelayCnt < (POWERONDELAYTIME - 5))

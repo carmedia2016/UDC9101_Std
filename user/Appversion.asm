@@ -1,0 +1,23 @@
+	
+	.sect "appversion"
+	;.word 0x5245    ;  ¡¢0x52 R 0X45 E 0X43 C
+	;.word 0x4300   
+	;.word 0x494E    ; 0x49 I 0X4e N 0X56 V
+	;.word 0x5600   
+	.word 0x0000    
+	.word 0x0000
+	.word 0x0000    
+	.word 0x0000     
+	.word 0x0000
+	.word 0x0000
+	.word 0x0000     
+	.word 0x0000    
+	.word 0x0000     
+	.word 0x0000
+	.word 0x0000
+	.word 0x0000     
+	.word 0x0000    
+	.word 0x0000     
+	.word 0x0000
+	.word 0x0000
+	.end
